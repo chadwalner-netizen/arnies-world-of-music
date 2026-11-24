@@ -118,7 +118,7 @@
     copy.className = "playlist-copy";
     title.textContent = video.title;
     meta.className = "song-meta";
-    meta.textContent = `${video.artistRole || "Song artist"}: ${video.artist} · ${video.genre}`;
+    meta.textContent = `${video.artistRole || "Song artist"}: ${video.artist} · ${video.genre}${video.songwriter?` · Written by ${video.songwriter}`:""}`;
     copy.append(title, meta);
     if (hasPlayableVideo(video)) {
       status.className = "video-status";
