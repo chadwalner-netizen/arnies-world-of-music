@@ -301,6 +301,8 @@
 .guitar-image {
   width: 100%;
   aspect-ratio: 4 / 5;
+  box-sizing: border-box;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
   display: grid;
   place-items: center;
   padding: 1rem;
@@ -315,6 +317,10 @@
   height: 100%;
   display: block;
   object-fit: contain;
+  min-width: 0;
+  min-height: 0;
+  border: 0;
+  border-radius: 8px;
   filter: drop-shadow(0 14px 16px #0008);
   transition: transform .25s ease, filter .25s ease;
 }
@@ -343,7 +349,7 @@
   justify-content: center;
   gap: .75rem;
   padding: 1.35rem 1.1rem 1.4rem;
-  border-top: 1px solid #382b18;
+  border-top: 0;
   background: linear-gradient(180deg, #0c2134 0%, #050c14 100%);
   text-align: center;
 }

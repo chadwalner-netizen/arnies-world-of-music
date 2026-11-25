@@ -82,6 +82,7 @@
     ,"https://i.ytimg.com/vi/FCSuVi45_vk/hqdefault.jpg"
     ,"https://i.ytimg.com/vi/pkKx_fJyGsU/hqdefault.jpg"
     ,"https://i.ytimg.com/vi/g7Wg-Z5YI7Y/hqdefault.jpg"
+    ,"https://i.ytimg.com/vi/ydLM8EXSTaA/hqdefault.jpg"
   ];
 
   const videos = [
@@ -115,7 +116,7 @@
     { id: 127, title: "I Got The Hots For You Babe", artist: "B&B", artistRole: "Original artist", genre: "Unclassified", thumb: 26, featured: false, youtubeId: "fd6hRqX4g5A", youtubeUrl: "https://www.youtube.com/watch?v=fd6hRqX4g5A", embeddable: true },
     { id: 128, title: "Mr. Tambourine Man", artist: "Bob Dylan", artistRole: "Original artist", genre: "Folk Rock", thumb: 27, featured: false, youtubeId: "a1yGJl6QSjE", youtubeUrl: "https://www.youtube.com/watch?v=a1yGJl6QSjE", embeddable: true },
     { id: 129, title: "Noodling", artist: "Improvisation", artistRole: "Instrumental", genre: "Instrumental", thumb: 28, featured: false, youtubeId: "0dvq_g4UJuw", youtubeUrl: "https://www.youtube.com/watch?v=0dvq_g4UJuw", embeddable: true },
-    { id: 130, title: "Silver Cup Silver Spoon", artist: "To be confirmed", artistRole: "Song artist", genre: "Unclassified", thumb: 29, featured: false, youtubeId: "ek4EcxwxPKE", youtubeUrl: "https://www.youtube.com/watch?v=ek4EcxwxPKE", embeddable: true },
+    { id: 130, title: "Silver Cup Silver Spoon", artist: "Bernstein & Blattner", artistRole: "Song artist", genre: "Unclassified", thumb: 29, featured: false, youtubeId: "ek4EcxwxPKE", youtubeUrl: "https://www.youtube.com/watch?v=ek4EcxwxPKE", embeddable: true },
     { id: 131, title: "Take It Easy", artist: "Jackson Browne / Glenn Frey", artistRole: "Song artist", genre: "Rock", thumb: 30, featured: false, youtubeId: "yJBLCHpnBXk", youtubeUrl: "https://www.youtube.com/watch?v=yJBLCHpnBXk", embeddable: true },
     { id: 132, title: "Up on Cripple Creek", artist: "The Band", artistRole: "Original artist", genre: "Roots Rock", thumb: 31, featured: false, youtubeId: "B2DJPTa3Tl8", youtubeUrl: "https://www.youtube.com/watch?v=B2DJPTa3Tl8", embeddable: true },
     { id: 133, title: "Yogurt Lady", artist: "Arnie Bernstein", artistRole: "Written and performed by", genre: "Folk Rock", thumb: 32, featured: false, youtubeId: "oF4QvMUu8nk", youtubeUrl: "https://www.youtube.com/watch?v=oF4QvMUu8nk", embeddable: true }
@@ -158,12 +159,13 @@
     { id: 202, title: "I Can’t Help Falling in Love - Version 1", artist: "Arlo Guthrie", artistRole: "Performed by", genre: "Pop", thumb: 68, featured: false, vault: false, youtubeId: "KEdZUaRNY04", youtubeUrl: "https://www.youtube.com/watch?v=KEdZUaRNY04", embeddable: true },
     { id: 203, title: "Someday Soon - Version 1", artist: "Suzy Bogguss", artistRole: "Song artist", genre: "Country", thumb: 69, featured: false, vault: false, youtubeId: "vkMsqDOANEs", youtubeUrl: "https://www.youtube.com/watch?v=vkMsqDOANEs", embeddable: true },
     { id: 204, title: "River Song - Version 1", artist: "Nefesh Mountain", artistRole: "Song artist", genre: "Folk", thumb: 70, featured: false, vault: false, youtubeId: "L_iHEbRU1SY", youtubeUrl: "https://www.youtube.com/watch?v=L_iHEbRU1SY", embeddable: true },
-    { id: 205, title: "Adonai Loves Me - Version 1", artist: "Nefesh Mountain", artistRole: "Song artist", genre: "Folk", thumb: 71, featured: false, vault: false, youtubeId: "C6N4fvqwqxk", youtubeUrl: "https://www.youtube.com/watch?v=C6N4fvqwqxk", embeddable: true },
+    { id: 205, title: "Adonai Love Me - Version 1", artist: "Nefesh Mountain", artistRole: "Song artist", genre: "Folk", thumb: 71, featured: false, vault: false, youtubeId: "C6N4fvqwqxk", youtubeUrl: "https://www.youtube.com/watch?v=C6N4fvqwqxk", embeddable: true },
     { id: 206, title: "The Budick Tapes – Part 2", artist: "Arnie / The Budick Tapes", artistRole: "Song artist", genre: "Archive", thumb: 73, featured: false, vault: true, youtubeId: "V0ESoqLKPIY", youtubeUrl: "https://www.youtube.com/watch?v=V0ESoqLKPIY", embeddable: true },
-    { id: 207, title: "Adonai Loves Me - Version 2", artist: "Nefesh Mountain", artistRole: "Song artist", genre: "Folk", thumb: 74, featured: true, vault: false, youtubeId: "v_N4qQp37p8", youtubeUrl: "https://www.youtube.com/watch?v=v_N4qQp37p8", embeddable: true },
+    { id: 207, title: "Adonai Love Me - Version 2", artist: "Nefesh Mountain", artistRole: "Song artist", genre: "Folk", thumb: 74, featured: true, vault: false, youtubeId: "v_N4qQp37p8", youtubeUrl: "https://www.youtube.com/watch?v=v_N4qQp37p8", embeddable: true },
     { id: 208, title: "I Can’t Help Falling in Love - Version 2", artist: "Arlo Guthrie", artistRole: "Performed by", genre: "Pop", thumb: 75, featured: false, vault: false, youtubeId: "FCSuVi45_vk", youtubeUrl: "https://www.youtube.com/watch?v=FCSuVi45_vk", embeddable: true },
     { id: 209, title: "Someday Soon - Version 2", artist: "Suzy Bogguss", artistRole: "Song artist", genre: "Country", thumb: 76, featured: false, vault: false, youtubeId: "pkKx_fJyGsU", youtubeUrl: "https://www.youtube.com/watch?v=pkKx_fJyGsU", embeddable: true },
     { id: 210, title: "River Song - Version 2", artist: "Nefesh Mountain", artistRole: "Song artist", genre: "Folk", thumb: 77, featured: false, vault: false, youtubeId: "g7Wg-Z5YI7Y", youtubeUrl: "https://www.youtube.com/watch?v=g7Wg-Z5YI7Y", embeddable: true }
+    ,{ id: 211, title: "Blackbird", artist: "Paul McCartney", artistRole: "Song artist", genre: "Folk Rock", thumb: 78, featured: false, vault: false, youtubeId: "ydLM8EXSTaA", youtubeUrl: "https://www.youtube.com/watch?v=ydLM8EXSTaA", embeddable: true }
   ];
 
   // Keep each song's versions together, in numerical order, while preserving
