@@ -87,7 +87,25 @@
     ,"https://i.ytimg.com/vi/33EjRj3bcVI/hqdefault.jpg"
     ,"https://i.ytimg.com/vi/H2KAy2ukunk/hqdefault.jpg"
     ,"https://i.ytimg.com/vi/99n-YSd6WTo/hqdefault.jpg"
-    ,"https://i.ytimg.com/vi/74N9u8vogS0/hqdefault.jpg"
+    ,"https://i.ytimg.com/vi/74N9u8vogS0/hqdefault.jpg",
+    "https://i.ytimg.com/vi/-Wg-JMvQmgs/hqdefault.jpg",
+    "https://i.ytimg.com/vi/433UFkD5sKY/hqdefault.jpg",
+    "https://i.ytimg.com/vi/k1axzDrJHEE/hqdefault.jpg",
+    "https://i.ytimg.com/vi/p6kGYFSsMPc/hqdefault.jpg",
+    "https://i.ytimg.com/vi/MnnObIA_in4/hqdefault.jpg",
+    "https://i.ytimg.com/vi/IAIljV8AzFQ/hqdefault.jpg",
+    "https://i.ytimg.com/vi/t98A-0dKEIg/hqdefault.jpg",
+    "https://i.ytimg.com/vi/yTlHJYBIiqI/hqdefault.jpg",
+    "https://i.ytimg.com/vi/vqTIPo1FslY/hqdefault.jpg",
+    "https://i.ytimg.com/vi/bCKcTvxe3Tg/hqdefault.jpg",
+    "https://i.ytimg.com/vi/l0lP3lr4O5I/hqdefault.jpg",
+    "https://i.ytimg.com/vi/nXsQqWX8vqQ/hqdefault.jpg",
+    "https://i.ytimg.com/vi/K1p5jfcpzWA/hqdefault.jpg",
+    "https://i.ytimg.com/vi/ghR6WvIpktg/hqdefault.jpg",
+    "https://i.ytimg.com/vi/0lMce8Prvho/hqdefault.jpg",
+    "https://i.ytimg.com/vi/gvat_YIPq7g/hqdefault.jpg",
+    "https://i.ytimg.com/vi/vHYhkZMiZJM/hqdefault.jpg",
+    "https://i.ytimg.com/vi/r1DMiIt1RaI/hqdefault.jpg"
   ];
 
   const videos = [
@@ -133,7 +151,7 @@
     { id: 138, title: "Queen Jane Approximately", artist: "Bob Dylan", artistRole: "Song artist", genre: "Music", thumb: 37, featured: false, youtubeId: "XoSa2R6RMgM", youtubeUrl: "https://www.youtube.com/watch?v=XoSa2R6RMgM", embeddable: true },
     { id: 139, title: "Angel from Montgomery", artist: "Bonnie Raitt", songwriter: "John Prine", artistRole: "Performed by", genre: "Music", thumb: 38, featured: false, youtubeId: "xDZ25Xf4EsE", youtubeUrl: "https://www.youtube.com/watch?v=xDZ25Xf4EsE", embeddable: true },
     { id: 140, title: "City of New Orleans", artist: "Arlo Guthrie", artistRole: "Performed by", genre: "Music", thumb: 39, featured: false, youtubeId: "TW2Ho5CbTOk", youtubeUrl: "https://www.youtube.com/watch?v=TW2Ho5CbTOk", embeddable: true },
-    { id: 141, title: "I Can’t Help Myself", artist: "Four Tops", artistRole: "Song artist", genre: "Music", thumb: 40, featured: false, youtubeId: "19GA07yAUbQ", youtubeUrl: "https://www.youtube.com/watch?v=19GA07yAUbQ", embeddable: true },
+    { id: 141, title: "I Can’t Help Falling in Love with You", artist: "Arlo Guthrie", artistRole: "Performed by", genre: "Music", thumb: 40, featured: false, youtubeId: "19GA07yAUbQ", youtubeUrl: "https://www.youtube.com/watch?v=19GA07yAUbQ", embeddable: true },
     { id: 142, title: "Children of Darkness", artist: "Richard Fariña", artistRole: "Song artist", genre: "Music", thumb: 41, featured: false, youtubeId: "kQNkvM-riSA", youtubeUrl: "https://www.youtube.com/watch?v=kQNkvM-riSA", embeddable: true },
     { id: 143, title: "Coming Into Los Angeles", artist: "Arlo Guthrie", artistRole: "Song artist", genre: "Music", thumb: 42, featured: false, youtubeId: "dV8Kj1wTUD8", youtubeUrl: "https://www.youtube.com/watch?v=dV8Kj1wTUD8", embeddable: true },
     { id: 144, title: "Pack Up Your Sorrows", artist: "Richard Fariña", artistRole: "Song artist", genre: "Music", thumb: 43, featured: false, youtubeId: "Hc0UrLW1M4g", youtubeUrl: "https://www.youtube.com/watch?v=Hc0UrLW1M4g", embeddable: true },
@@ -172,10 +190,28 @@
     { id: 210, title: "River Song - Version 2", artist: "Nefesh Mountain", artistRole: "Song artist", genre: "Folk", thumb: 77, featured: false, vault: false, youtubeId: "g7Wg-Z5YI7Y", youtubeUrl: "https://www.youtube.com/watch?v=g7Wg-Z5YI7Y", embeddable: true }
     ,{ id: 211, title: "Blackbird", artist: "Paul McCartney", artistRole: "Song artist", genre: "Folk Rock", thumb: 78, featured: false, vault: false, youtubeId: "ydLM8EXSTaA", youtubeUrl: "https://www.youtube.com/watch?v=ydLM8EXSTaA", embeddable: true }
     ,{ id: 212, title: "One More Weekend", artist: "Bob Dylan", artistRole: "Song artist", genre: "Blues Rock", thumb: 79, featured: false, vault: false, youtubeId: "QHBOo-IJK4c", youtubeUrl: "https://www.youtube.com/watch?v=QHBOo-IJK4c", embeddable: true }
-    ,{ id: 213, title: "Harvest Moon", artist: "Neil Young", artistRole: "Song artist", genre: "Folk Rock", thumb: 80, featured: false, vault: false, youtubeId: "33EjRj3bcVI", youtubeUrl: "https://www.youtube.com/watch?v=33EjRj3bcVI", embeddable: true }
+    ,{ id: 213, title: "Harvest Moon - Version 1", artist: "Neil Young", artistRole: "Song artist", genre: "Folk Rock", thumb: 80, featured: false, vault: false, youtubeId: "33EjRj3bcVI", youtubeUrl: "https://www.youtube.com/watch?v=33EjRj3bcVI", embeddable: true }
     ,{ id: 214, title: "Who Knows Where the Time Goes", artist: "Eva Cassidy", artistRole: "Performed by", genre: "Folk", thumb: 81, featured: false, vault: false, youtubeId: "H2KAy2ukunk", youtubeUrl: "https://www.youtube.com/watch?v=H2KAy2ukunk", embeddable: true }
     ,{ id: 215, title: "Wagon Wheel", artist: "Old Crow Medicine Show", artistRole: "Song artist", genre: "Country", thumb: 82, featured: false, vault: false, youtubeId: "99n-YSd6WTo", youtubeUrl: "https://www.youtube.com/watch?v=99n-YSd6WTo", embeddable: true }
     ,{ id: 216, title: "You're Gonna Make Me Lonesome When You Go", artist: "Miley Cyrus", songwriter: "Bob Dylan", artistRole: "Performed by", genre: "Folk Rock", thumb: 83, featured: false, vault: false, youtubeId: "74N9u8vogS0", youtubeUrl: "https://www.youtube.com/watch?v=74N9u8vogS0", embeddable: true }
+    ,{"id": 217, "title": "Adonai Love Me", "artist": "Nefesh Mountain", "artistRole": "Song artist", "genre": "Music", "thumb": 84, "featured": false, "vault": false, "maine2026": true, "youtubeId": "-Wg-JMvQmgs", "youtubeUrl": "https://www.youtube.com/watch?v=-Wg-JMvQmgs", "embeddable": true}
+    ,{"id": 218, "title": "Hallelujah - Buckley", "artist": "Jeff Buckley", "artistRole": "Performed by", "genre": "Music", "thumb": 85, "featured": false, "vault": false, "maine2026": true, "youtubeId": "433UFkD5sKY", "youtubeUrl": "https://www.youtube.com/watch?v=433UFkD5sKY", "embeddable": true}
+    ,{"id": 219, "title": "Hallelujah - Leonard Cohen", "artist": "Leonard Cohen", "artistRole": "Song artist", "genre": "Music", "thumb": 86, "featured": false, "vault": false, "maine2026": true, "youtubeId": "k1axzDrJHEE", "youtubeUrl": "https://www.youtube.com/watch?v=k1axzDrJHEE", "embeddable": true}
+    ,{"id": 220, "title": "Harvest Moon - Version 2", "artist": "Neil Young", "artistRole": "Song artist", "genre": "Folk Rock", "thumb": 87, "featured": false, "vault": false, "maine2026": false, "youtubeId": "p6kGYFSsMPc", "youtubeUrl": "https://www.youtube.com/watch?v=p6kGYFSsMPc", "embeddable": true}
+    ,{"id": 221, "title": "Jeremiah Surrender", "artist": "Credit pending", "artistRole": "Song artist", "genre": "Music", "thumb": 88, "featured": false, "vault": false, "maine2026": true, "youtubeId": "MnnObIA_in4", "youtubeUrl": "https://www.youtube.com/watch?v=MnnObIA_in4", "embeddable": true}
+    ,{"id": 222, "title": "Long Black Veil", "artist": "Credit pending", "artistRole": "Song artist", "genre": "Music", "thumb": 89, "featured": false, "vault": false, "maine2026": true, "youtubeId": "IAIljV8AzFQ", "youtubeUrl": "https://www.youtube.com/watch?v=IAIljV8AzFQ", "embeddable": true}
+    ,{"id": 223, "title": "It Makes No Difference - Version 1", "artist": "The Band", "artistRole": "Song artist", "genre": "Music", "thumb": 90, "featured": false, "vault": false, "maine2026": true, "youtubeId": "t98A-0dKEIg", "youtubeUrl": "https://www.youtube.com/watch?v=t98A-0dKEIg", "embeddable": true}
+    ,{"id": 224, "title": "It Makes No Difference - Version 2", "artist": "The Band", "artistRole": "Song artist", "genre": "Music", "thumb": 91, "featured": false, "vault": false, "maine2026": true, "youtubeId": "yTlHJYBIiqI", "youtubeUrl": "https://www.youtube.com/watch?v=yTlHJYBIiqI", "embeddable": true}
+    ,{"id": 225, "title": "Must Be Xmas", "artist": "Credit pending", "artistRole": "Song artist", "genre": "Music", "thumb": 92, "featured": false, "vault": false, "maine2026": true, "youtubeId": "vqTIPo1FslY", "youtubeUrl": "https://www.youtube.com/watch?v=vqTIPo1FslY", "embeddable": true}
+    ,{"id": 226, "title": "Night They Drove Old Dixie Down", "artist": "The Band", "artistRole": "Song artist", "genre": "Music", "thumb": 93, "featured": false, "vault": false, "maine2026": true, "youtubeId": "bCKcTvxe3Tg", "youtubeUrl": "https://www.youtube.com/watch?v=bCKcTvxe3Tg", "embeddable": true}
+    ,{"id": 227, "title": "When I Paint My Masterpiece - Version 1", "artist": "The Band", "artistRole": "Song artist", "genre": "Music", "thumb": 94, "featured": false, "vault": false, "maine2026": true, "youtubeId": "l0lP3lr4O5I", "youtubeUrl": "https://www.youtube.com/watch?v=l0lP3lr4O5I", "embeddable": true}
+    ,{"id": 228, "title": "When I Paint My Masterpiece - Version 2", "artist": "Bob Dylan", "artistRole": "Song artist", "genre": "Music", "thumb": 95, "featured": false, "vault": false, "maine2026": true, "youtubeId": "nXsQqWX8vqQ", "youtubeUrl": "https://www.youtube.com/watch?v=nXsQqWX8vqQ", "embeddable": true}
+    ,{"id": 229, "title": "Rag Mama Rag", "artist": "The Band", "artistRole": "Song artist", "genre": "Music", "thumb": 96, "featured": false, "vault": false, "maine2026": true, "youtubeId": "K1p5jfcpzWA", "youtubeUrl": "https://www.youtube.com/watch?v=K1p5jfcpzWA", "embeddable": true}
+    ,{"id": 230, "title": "Slip Slidin' Away", "artist": "Paul Simon", "artistRole": "Song artist", "genre": "Folk Rock", "thumb": 97, "featured": false, "vault": false, "maine2026": false, "youtubeId": "ghR6WvIpktg", "youtubeUrl": "https://www.youtube.com/watch?v=ghR6WvIpktg", "embeddable": true}
+    ,{"id": 231, "title": "Stage Fright", "artist": "The Band", "artistRole": "Song artist", "genre": "Music", "thumb": 98, "featured": false, "vault": false, "maine2026": true, "youtubeId": "0lMce8Prvho", "youtubeUrl": "https://www.youtube.com/watch?v=0lMce8Prvho", "embeddable": true}
+    ,{"id": 232, "title": "Take Me Home Country Roads", "artist": "John Denver", "artistRole": "Song artist", "genre": "Music", "thumb": 99, "featured": false, "vault": false, "maine2026": true, "youtubeId": "gvat_YIPq7g", "youtubeUrl": "https://www.youtube.com/watch?v=gvat_YIPq7g", "embeddable": true}
+    ,{"id": 233, "title": "The Weight", "artist": "The Band", "artistRole": "Song artist", "genre": "Music", "thumb": 100, "featured": false, "vault": false, "maine2026": true, "youtubeId": "vHYhkZMiZJM", "youtubeUrl": "https://www.youtube.com/watch?v=vHYhkZMiZJM", "embeddable": true}
+    ,{"id": 234, "title": "Up on Cripple Creek", "artist": "The Band", "artistRole": "Song artist", "genre": "Music", "thumb": 101, "featured": false, "vault": false, "maine2026": true, "youtubeId": "r1DMiIt1RaI", "youtubeUrl": "https://www.youtube.com/watch?v=r1DMiIt1RaI", "embeddable": true}
   ];
 
   // Keep each song's versions together, in numerical order, while preserving
@@ -205,10 +241,10 @@
     emitted.add(info.song);
   }
 
-  const weekendTitles = new Set(["i can’t help myself", "noodling", "her majesty", "up on cripple creek", "harvest moon", "acoustic noodling", "i got the hots for you babe", "mr. tambourine man", "take it easy", "yogurt lady", "silver cup silver spoon", "the wind blows chilly", "i shall be released", "when i paint my masterpiece", "queen jane approximately", "early morning rain", "desolation row", "louise", "i can’t help falling in love", "city of new orleans", "angel from montgomery", "telegraph road", "pack up your sorrows", "coming into los angeles", "children of darkness", "when the ship comes in", "running on empty", "days like this", "call it a loan", "before the deluge", "brown eyed girl", "into the mystic", "tupelo honey", "someone like you"]);
+  const weekendTitles = new Set(["i can’t help falling in love with you", "noodling", "her majesty", "up on cripple creek", "harvest moon", "acoustic noodling", "i got the hots for you babe", "mr. tambourine man", "take it easy", "yogurt lady", "silver cup silver spoon", "the wind blows chilly", "i shall be released", "when i paint my masterpiece", "queen jane approximately", "early morning rain", "desolation row", "louise", "i can’t help falling in love", "city of new orleans", "angel from montgomery", "telegraph road", "pack up your sorrows", "coming into los angeles", "children of darkness", "when the ship comes in", "running on empty", "days like this", "call it a loan", "before the deluge", "brown eyed girl", "into the mystic", "tupelo honey", "someone like you"]);
   for (const video of orderedVideos) {
     const base = video.title.replace(/\s*[-–—]\s*Version\s+\d+$/i, "").toLowerCase();
-    video.weekendInMaine = weekendTitles.has(base);
+    video.weekendInMaine = !video.maine2026 && weekendTitles.has(base);
   }
 
   window.ARNIE_MUSIC_DATA = Object.freeze({
